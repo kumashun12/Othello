@@ -1,4 +1,4 @@
-﻿#main.py
+#main.py
 
 import field
 import player
@@ -81,7 +81,7 @@ while True:
     else:
         r, c = mover(board, turn)
         print(f"AIは{r+1, c+1}に置きました")
-        time.sleep(3)
+        time.sleep(0.5)
 
     if player.piece(board, r, c, turn):
         turn *= -1
